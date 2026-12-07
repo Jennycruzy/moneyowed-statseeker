@@ -1,0 +1,33 @@
+To: Verizon Internet Dedicated - Managed Service account team
+Re: SLA credit request for 2026-11 (12 circuits, $1,235.00)
+
+Under the Internet Dedicated - Managed Service Service Level Agreement ("SLA") (https://www.verizon.com/business/service_guide/reg/cp_internet_dedicated_managed_sla.pdf), we request the following service credits for 2026-11.
+How to claim (Verizon SLA 5.2.2.1): "Requests for credit must be submitted in writing to the account team within 30 days of opening a Trouble Ticket." Each line gives the date, the time the outage began and ended, the site and the circuit ID, as the SLA asks.
+
+- Store S0146, circuit VZ/IDM/700439: availability 99.6443% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-30.
+    outage 2026-11-30T21:26:20Z to 2026-12-01T00:51:28Z (ticket VERIZON-000146 opened 2026-11-30T22:26:16Z)
+- Store S0151, circuit VZ/IDM/700454: availability 99.6851% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-30.
+    outage 2026-11-30T01:40:25Z to 2026-11-30T03:56:28Z (ticket VERIZON-000148 opened 2026-11-30T02:26:08Z)
+- Store S0504, circuit VZ/IDM/701513: availability 99.6085% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-07.
+    outage 2026-11-07T21:27:13Z to 2026-11-08T00:16:20Z (ticket VERIZON-000161 opened 2026-11-07T22:33:08Z)
+- Store S0512, circuit VZ/IDM/701537: availability 99.7206% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-12.
+    outage 2026-11-12T03:24:48Z to 2026-11-12T05:25:29Z (ticket VERIZON-000162 opened 2026-11-12T03:29:18Z)
+- Store S0903, circuit VZ/IDM/702710: availability 99.4985% against 99.9% -> 10%; credit 10% of the $950.00 MRC = $95.00. Last day to claim: 2026-12-12.
+    outage 2026-11-12T15:46:04Z to 2026-11-12T19:22:44Z (ticket VERIZON-000174 opened 2026-11-12T16:22:10Z)
+- Store S1138, circuit VZ/IDM/703415: availability 97.8233% against 99.9% -> 15% + time to repair 15%; credit 30% of the $950.00 MRC = $285.00. Last day to claim: 2026-12-15.
+    outage 2026-11-15T04:18:57Z to 2026-11-15T19:59:16Z (ticket VERIZON-000177 opened 2026-11-15T05:24:13Z)
+- Store S1232, circuit VZ/IDM/703697: availability 99.704% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-15.
+    outage 2026-11-15T10:32:06Z to 2026-11-15T12:39:59Z (ticket VERIZON-000183 opened 2026-11-15T11:43:57Z)
+- Store S1358, circuit VZ/IDM/704075: availability 99.8503% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-10.
+    outage 2026-11-10T20:27:26Z to 2026-11-10T21:32:07Z (ticket VERIZON-000188 opened 2026-11-10T21:12:55Z)
+- Store S1577, circuit VZ/IDM/704732: availability 99.6981% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-19.
+    outage 2026-11-19T14:54:28Z to 2026-11-19T17:04:52Z (ticket VERIZON-000197 opened 2026-11-19T15:02:46Z)
+- Store S1727, circuit VZ/IDM/705182: availability 99.7087% against 99.9% -> 5%; credit 5% of the $950.00 MRC = $47.50. Last day to claim: 2026-12-14.
+    outage 2026-11-14T11:06:47Z to 2026-11-14T13:12:38Z (ticket VERIZON-000203 opened 2026-11-14T11:09:47Z)
+- Store S1912, circuit VZ/IDM/705737: availability 99.3163% against 99.9% -> 10% + time to repair 10%; credit 20% of the $950.00 MRC = $190.00. Last day to claim: 2026-12-14.
+    outage 2026-11-14T03:21:10Z to 2026-11-14T08:16:31Z (ticket VERIZON-000208 opened 2026-11-14T03:42:34Z)
+- Store S1971, circuit VZ/IDM/705914: availability 97.8865% against 99.9% -> 15% + time to repair 15%; credit 30% of the $950.00 MRC = $285.00. Last day to claim: 2026-12-21.
+    outage 2026-11-21T02:34:47Z to 2026-11-21T17:47:50Z (ticket VERIZON-000210 opened 2026-11-21T03:53:02Z)
+
+Total requested: $1,235.00.
+Outage times are from our Statseeker ping records; the calculation and its inputs are in proof.json (sha256 b62b7e1dd72be658).

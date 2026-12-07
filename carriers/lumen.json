@@ -1,0 +1,27 @@
+{
+ "carrier": "lumen",
+ "name": "Lumen Internet Services (On-Net, United States: Gold Internet)",
+ "document": "Lumen Service Level Agreement",
+ "version": "Version: November 16, 2026",
+ "url": "https://assets.lumen.com/is/content/Lumen/lumen-service-level-agreementpdf",
+ "fetched": "2026-12-07",
+ "document_sha256": "b34f21345848fd9ab5f5545506b7d227fe9bef9a147af40ac92d076b756818fe",
+ "tier_used": "GOLD (99.99%): \"Off-Net Internet Services in United States and Canada and all On-Net Internet Services regardless of the global region (collectively \"Gold Internet\")\"",
+ "quotes": {
+  "credit_rule": "If a Qualifying Service experiences Service Unavailability, Customer is entitled to a credit as a percentage of the MRCs, BCCs, or Calculated Monthly O&M, as applicable, for the Affected Service as set forth in Table 2.1.",
+  "gold_table": "GOLD 99.99%: 00:04:33 - 00:43:00 = 10% | 00:43:01 - 04:00:00 = 20% | 04:00:01 - 08:00:00 = 30% | 08:00:01 - 12:00:00 = 40% | 12:00:01 - 20:00:00 = 50% | 20:00:01 or greater = 100%",
+  "unavailability": "\"Service Unavailability\" is defined as the complete inability (for reasons other than an Excused Outage) of Customer to deliver IP packets, from an individual Customer site to the network over the Qualifying Service. ... Service Unavailability is measured from the time a trouble ticket is opened to the time the Service is restored.",
+  "excused": "\"Excused Outage\" is defined as any event that adversely impacts the Service that is caused by: (a) the acts or omissions of Customer ... (c) Scheduled Maintenance, alteration, or implementation ... (l) force majeure events.",
+  "claim_deadline": "Unless otherwise set forth in the Agreement, Customer must notify Lumen of requests for service credits within 60 days after the end of the month in which the event occurred.",
+  "cap": "In no event will Service Level credits in any calendar month exceed 100% of the total MRC, BCC, or Calculated Monthly O&M for the Affected Services. Unless otherwise stated, Service Levels are measured over a calendar month.",
+  "records": "Lumen's maintenance log and trouble ticketing systems are used to calculate Service Level events.",
+  "chronic": "For an affected ... Internet Service ... when Service experiences Service Unavailability in any calendar month: (i) for more than one consecutive hour in each of three consecutive calendar months, or (ii) more than 24 aggregate hours during a calendar month. ... must exercise its right to terminate the Affected Service under this Section, in writing, within 30 days after the event giving rise to the termination right."
+ },
+ "gold_tiers_seconds": [[273, 10], [2581, 20], [14401, 30], [28801, 40], [43201, 50], [72001, 100]],
+ "tiers_note": "Each pair is [at least this many seconds of Service Unavailability in the month, credit %]. The month's ticketed unavailability is added up, since \"Service Levels are measured over a calendar month\".",
+ "claim_days_after_month_end": 60,
+ "chronic_aggregate_seconds": 86400,
+ "chronic_consecutive_seconds": 3600,
+ "chronic_notice_days": 30,
+ "cap_pct": 100
+}

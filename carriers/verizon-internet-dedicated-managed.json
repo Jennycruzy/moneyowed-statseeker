@@ -1,0 +1,32 @@
+{
+ "carrier": "verizon",
+ "name": "Verizon Internet Dedicated - Managed Service",
+ "document": "Internet Dedicated - Managed Service Service Level Agreement (\"SLA\")",
+ "url": "https://www.verizon.com/business/service_guide/reg/cp_internet_dedicated_managed_sla.pdf",
+ "index_page": "https://www.verizon.com/business/service_guide/reg/cp/internet/dedicated/managed.htm",
+ "fetched": "2026-12-07",
+ "document_sha256": "20bf8864a507a93a39a6c08134ef10a735a911f5f82df937f5cef8b845586a52",
+ "column_used": "Verizon Network and Other Verizon Network Access",
+ "quotes": {
+  "availability_definition": "Availability is based on the total number of minutes in a billing month during which the managed site is unavailable to exchange data between all Internet Dedicated - Managed Service sites due to a Hard Outage, divided by the total number of minutes in that month.",
+  "availability_formula": "Monthly Availability (%) = 1 - (Total minutes of site Hard Outage per month / # days in month x 24 hours x 60 min) x 100%",
+  "targets": "Availability (dual circuit, dual router) 100.0% | Availability (dual circuit, single router) 99.95% | Availability (single circuit, single router) 99.9%",
+  "credit_rule": "If Verizon fails to meet the Availability SLA, Customer account will be credited a percentage of the MRC for Internet Dedicated - Managed Service based upon the availability calculated for the calendar month as shown in the table below.",
+  "ticket_rule": "A site is not considered unavailable during interruptions not reported by Customer, or for which no trouble ticket was opened.",
+  "ttr_definition": "The TTR time starts when a trouble ticket is opened after a Hard Outage by Verizon or the Customer, and concludes with the restoration of Internet Dedicated - Managed Service.",
+  "ttr_table": "TIME TO REPAIR CREDIT TABLE - VERIZON DATA MAINTENANCE - NETWORK: 0:00:00-3:29:59 0% | 3:30:00-3:59:59 5% | 4:00:00-5:59:59 10% | 6 Hours Plus 15%",
+  "exclusions": "No credit will be due to the extent the SLA is not met because of scheduled maintenance by Verizon within Verizon's maintenance windows. ... because proper power is not available to the CPE. ... because of any act or omission on the part of the Customer",
+  "claim_deadline": "Requests for credit must be submitted in writing to the account team within 30 days of opening a Trouble Ticket. The credit request must contain the following information: The date the outage occurred. The time the outage began and ended. The Site(s) and Circuit ID(s) for each impacted.",
+  "cap": "The maximum amount of credit in any calendar month shall not exceed 100% of the MRC and/or nonrecurring charge (\"NRC\") for the Internet Dedicated - Managed Service which, absent the credit, would have been charged that month.",
+  "chronic": "If Verizon has failed to meet the same SLA for three consecutive months, Customer may elect to: ... discontinue Internet Dedicated - Managed Service without liability ... Customer must submit a written disconnect notice to their Verizon Account Team within 30 days following the end of either the third or subsequent consecutive month of Verizon's failure to meet the SLA."
+ },
+ "availability_tables": {
+  "dual_dual": { "target": 100, "tiers": [[100, 10], [99.90, 15], [99.50, 20], [99.00, 30], [98.00, 50], [97.00, 100]] },
+  "dual_single": { "target": 99.95, "tiers": [[99.95, 5], [99.90, 10], [99.00, 15], [98.00, 25], [96.00, 50], [94.00, 100]] },
+  "single_single": { "target": 99.9, "tiers": [[99.90, 5], [99.50, 10], [99.00, 15], [97.00, 25], [95.00, 35], [93.00, 50], [90.00, 100]] }
+ },
+ "tiers_note": "Each pair is [below, credit %]: availability below the first number earns that credit; the lowest matching row wins. This reads the table's rows (\"99.89% to 99.50%\" and so on) without gaps.",
+ "ttr_tiers_minutes": [[210, 5], [240, 10], [360, 15]],
+ "claim_days_after_ticket": 30,
+ "cap_pct": 100
+}

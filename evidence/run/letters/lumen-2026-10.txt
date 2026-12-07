@@ -1,0 +1,207 @@
+To: Lumen Internet Services (On-Net, United States: Gold Internet) account team
+Re: SLA credit request for 2026-10 (99 circuits, $24,992.00)
+
+Under the Lumen Service Level Agreement (https://assets.lumen.com/is/content/Lumen/lumen-service-level-agreementpdf), we request the following service credits for 2026-10.
+How to claim (Lumen SLA section 8): "Customer must notify Lumen of requests for service credits within 60 days after the end of the month in which the event occurred", through Customer Service or "a written request with sufficient detail to identify the Affected Service".
+
+- Store S0036, circuit LUM-DIA-4410036: 7.37 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000235 opened 2026-10-14T13:37:37Z)
+- Store S0045, circuit LUM-DIA-4410045: 6.19 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000236 opened 2026-10-14T14:48:29Z)
+- Store S0061, circuit LUM-DIA-4410061: 7.62 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000237 opened 2026-10-14T13:23:00Z)
+- Store S0100, circuit LUM-DIA-4410100: 7.31 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000238 opened 2026-10-14T13:41:23Z)
+- Store S0109, circuit LUM-DIA-4410109: 7.15 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000239 opened 2026-10-14T13:50:54Z)
+- Store S0111, circuit LUM-DIA-4410111: 1.44 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-26T19:45:35Z to 2026-10-26T21:32:57Z (ticket LUMEN-000075 opened 2026-10-26T20:06:33Z)
+- Store S0139, circuit LUM-DIA-4410139: 7.62 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000240 opened 2026-10-14T13:23:00Z)
+- Store S0143, circuit LUM-DIA-4410143: 10.07 h of Service Unavailability from ticket to restoration (Gold); credit 40% of the $880.00 MRC = $352.00. Last day to claim: 2026-12-30.
+    outage 2026-10-25T12:31:12Z to 2026-10-25T22:42:05Z (ticket LUMEN-000077 opened 2026-10-25T12:37:36Z)
+- Store S0173, circuit LUM-DIA-4410173: 7.37 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000241 opened 2026-10-14T13:38:02Z)
+- Store S0218, circuit LUM-DIA-4410218: 7.46 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000242 opened 2026-10-14T13:32:34Z)
+- Store S0236, circuit LUM-DIA-4410236: 6.68 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000243 opened 2026-10-14T14:19:25Z)
+- Store S0332, circuit LUM-DIA-4410332: 1.62 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-08T20:44:53Z to 2026-10-08T23:14:20Z (ticket LUMEN-000080 opened 2026-10-08T21:36:55Z)
+- Store S0333, circuit LUM-DIA-4410333: 1.94 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-30T14:08:17Z to 2026-10-30T16:21:55Z (ticket LUMEN-000081 opened 2026-10-30T14:25:43Z)
+- Store S0345, circuit LUM-DIA-4410345: 0.54 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-07T10:59:14Z to 2026-10-07T12:36:56Z (ticket LUMEN-000082 opened 2026-10-07T12:04:33Z)
+- Store S0353, circuit LUM-DIA-4410353: 7.31 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000244 opened 2026-10-14T13:41:22Z)
+- Store S0354, circuit LUM-DIA-4410354: 7.31 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000245 opened 2026-10-14T13:41:23Z)
+- Store S0373, circuit LUM-DIA-4410373: 7.19 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000246 opened 2026-10-14T13:48:27Z)
+- Store S0375, circuit LUM-DIA-4410375: 0.48 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-15T01:29:39Z to 2026-10-15T03:09:39Z (ticket LUMEN-000084 opened 2026-10-15T02:40:58Z)
+- Store S0391, circuit LUM-DIA-4410391: 6.08 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000247 opened 2026-10-14T14:55:22Z)
+- Store S0393, circuit LUM-DIA-4410393: 0.21 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-17T09:13:59Z to 2026-10-17T09:33:20Z (ticket LUMEN-000086 opened 2026-10-17T09:20:35Z)
+- Store S0407, circuit LUM-DIA-4410407: 7.06 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000248 opened 2026-10-14T13:56:19Z)
+- Store S0430, circuit LUM-DIA-4410430: 6.89 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000249 opened 2026-10-14T14:06:53Z)
+- Store S0446, circuit LUM-DIA-4410446: 6.04 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000250 opened 2026-10-14T14:57:28Z)
+- Store S0452, circuit LUM-DIA-4410452: 0.41 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-17T06:33:22Z to 2026-10-17T07:05:07Z (ticket LUMEN-000089 opened 2026-10-17T06:40:19Z)
+- Store S0453, circuit LUM-DIA-4410453: 7.19 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000251 opened 2026-10-14T13:48:43Z)
+- Store S0490, circuit LUM-DIA-4410490: 6.52 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000252 opened 2026-10-14T14:28:47Z)
+- Store S0522, circuit LUM-DIA-4410522: 7.26 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000253 opened 2026-10-14T13:44:37Z)
+- Store S0531, circuit LUM-DIA-4410531: 0.94 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-20T02:03:19Z to 2026-10-20T03:31:56Z (ticket LUMEN-000091 opened 2026-10-20T02:35:29Z)
+- Store S0580, circuit LUM-DIA-4410580: 7.09 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000254 opened 2026-10-14T13:54:21Z)
+- Store S0612, circuit LUM-DIA-4410612: 0.20 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-27T21:35:28Z to 2026-10-27T22:07:06Z (ticket LUMEN-000093 opened 2026-10-27T21:55:16Z)
+- Store S0627, circuit LUM-DIA-4410627: 7.35 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000255 opened 2026-10-14T13:38:52Z)
+- Store S0686, circuit LUM-DIA-4410686: 6.65 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000256 opened 2026-10-14T14:21:02Z)
+- Store S0690, circuit LUM-DIA-4410690: 7.18 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000257 opened 2026-10-14T13:49:00Z)
+- Store S0698, circuit LUM-DIA-4410698: 7.43 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000258 opened 2026-10-14T13:34:14Z)
+- Store S0715, circuit LUM-DIA-4410715: 0.10 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-30T23:37:42Z to 2026-10-30T23:54:43Z (ticket LUMEN-000096 opened 2026-10-30T23:48:30Z)
+- Store S0717, circuit LUM-DIA-4410717: 7.21 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000259 opened 2026-10-14T13:47:23Z)
+- Store S0740, circuit LUM-DIA-4410740: 4.20 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-25T01:03:35Z to 2026-10-25T06:24:17Z (ticket LUMEN-000097 opened 2026-10-25T02:12:32Z)
+- Store S0750, circuit LUM-DIA-4410750: 7.34 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000260 opened 2026-10-14T13:39:25Z)
+- Store S0786, circuit LUM-DIA-4410786: 6.29 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000261 opened 2026-10-14T14:42:41Z)
+- Store S0792, circuit LUM-DIA-4410792: 1.08 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-23T15:14:45Z to 2026-10-23T16:34:19Z (ticket LUMEN-000098 opened 2026-10-23T15:29:40Z)
+- Store S0851, circuit LUM-DIA-4410851: 7.41 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000262 opened 2026-10-14T13:35:33Z)
+- Store S0935, circuit LUM-DIA-4410935: 5.13 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000263 opened 2026-10-14T15:52:06Z)
+- Store S0940, circuit LUM-DIA-4410940: 6.96 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000264 opened 2026-10-14T14:02:09Z)
+- Store S0952, circuit LUM-DIA-4410952: 2.26 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000265 opened 2026-10-14T18:44:15Z)
+- Store S1019, circuit LUM-DIA-4411019: 7.21 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000266 opened 2026-10-14T13:47:17Z)
+- Store S1022, circuit LUM-DIA-4411022: 6.60 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000267 opened 2026-10-14T14:24:10Z)
+- Store S1050, circuit LUM-DIA-4411050: 5.66 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000268 opened 2026-10-14T15:20:38Z)
+- Store S1065, circuit LUM-DIA-4411065: 1.43 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-16T12:20:23Z to 2026-10-16T15:17:59Z (ticket LUMEN-000106 opened 2026-10-16T13:52:22Z)
+- Store S1071, circuit LUM-DIA-4411071: 4.42 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-12T06:30:54Z to 2026-10-12T11:02:48Z (ticket LUMEN-000107 opened 2026-10-12T06:37:43Z)
+- Store S1082, circuit LUM-DIA-4411082: 7.30 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000269 opened 2026-10-14T13:41:48Z)
+- Store S1086, circuit LUM-DIA-4411086: 7.61 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000270 opened 2026-10-14T13:23:12Z)
+- Store S1091, circuit LUM-DIA-4411091: 33.81 h of Service Unavailability from ticket to restoration (Gold); credit 100% of the $880.00 MRC = $880.00. Last day to claim: 2026-12-30.
+    outage 2026-10-13T02:13:00Z to 2026-10-14T12:14:49Z (ticket LUMEN-000108 opened 2026-10-13T02:26:20Z)
+- Store S1094, circuit LUM-DIA-4411094: 7.14 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000271 opened 2026-10-14T13:51:37Z)
+- Store S1108, circuit LUM-DIA-4411108: 7.62 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000272 opened 2026-10-14T13:23:00Z)
+- Store S1128, circuit LUM-DIA-4411128: 6.32 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000273 opened 2026-10-14T14:40:35Z)
+- Store S1152, circuit LUM-DIA-4411152: 0.58 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-06T23:49:41Z to 2026-10-07T00:27:33Z (ticket LUMEN-000109 opened 2026-10-06T23:52:41Z)
+- Store S1175, circuit LUM-DIA-4411175: 5.32 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000274 opened 2026-10-14T15:40:44Z)
+- Store S1217, circuit LUM-DIA-4411217: 7.62 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000275 opened 2026-10-14T13:23:00Z)
+- Store S1240, circuit LUM-DIA-4411240: 7.17 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000276 opened 2026-10-14T13:49:56Z)
+- Store S1241, circuit LUM-DIA-4411241: 0.26 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-13T03:58:27Z to 2026-10-13T04:53:46Z (ticket LUMEN-000110 opened 2026-10-13T04:38:09Z)
+- Store S1243, circuit LUM-DIA-4411243: 7.28 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000277 opened 2026-10-14T13:43:19Z)
+- Store S1254, circuit LUM-DIA-4411254: 7.62 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000278 opened 2026-10-14T13:23:00Z)
+- Store S1259, circuit LUM-DIA-4411259: 6.54 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000279 opened 2026-10-14T14:27:45Z)
+- Store S1325, circuit LUM-DIA-4411325: 6.70 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000280 opened 2026-10-14T14:18:16Z)
+- Store S1340, circuit LUM-DIA-4411340: 7.45 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000281 opened 2026-10-14T13:33:17Z)
+- Store S1353, circuit LUM-DIA-4411353: 5.53 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000282 opened 2026-10-14T15:28:16Z)
+- Store S1363, circuit LUM-DIA-4411363: 5.96 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000283 opened 2026-10-14T15:02:36Z)
+- Store S1376, circuit LUM-DIA-4411376: 7.21 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000284 opened 2026-10-14T13:47:18Z)
+- Store S1441, circuit LUM-DIA-4411441: 7.42 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000285 opened 2026-10-14T13:34:56Z)
+- Store S1446, circuit LUM-DIA-4411446: 6.94 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000286 opened 2026-10-14T14:03:50Z)
+- Store S1454, circuit LUM-DIA-4411454: 7.20 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000287 opened 2026-10-14T13:48:04Z)
+- Store S1465, circuit LUM-DIA-4411465: 1.20 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-07T17:00:13Z to 2026-10-07T18:35:14Z (ticket LUMEN-000119 opened 2026-10-07T17:23:19Z)
+- Store S1504, circuit LUM-DIA-4411504: 7.51 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000288 opened 2026-10-14T13:29:32Z)
+- Store S1529, circuit LUM-DIA-4411529: 7.33 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000289 opened 2026-10-14T13:40:08Z)
+- Store S1575, circuit LUM-DIA-4411575: 9.06 h of Service Unavailability from ticket to restoration (Gold); credit 40% of the $880.00 MRC = $352.00. Last day to claim: 2026-12-30.
+    outage 2026-10-17T00:47:03Z to 2026-10-17T10:08:06Z (ticket LUMEN-000121 opened 2026-10-17T01:04:14Z)
+- Store S1604, circuit LUM-DIA-4411604: 5.87 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000290 opened 2026-10-14T15:07:38Z)
+- Store S1607, circuit LUM-DIA-4411607: 7.46 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000291 opened 2026-10-14T13:32:34Z)
+- Store S1610, circuit LUM-DIA-4411610: 7.19 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000292 opened 2026-10-14T13:48:28Z)
+- Store S1621, circuit LUM-DIA-4411621: 1.85 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-03T08:31:44Z to 2026-10-03T10:54:17Z (ticket LUMEN-000122 opened 2026-10-03T09:03:22Z)
+- Store S1651, circuit LUM-DIA-4411651: 0.79 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-18T13:14:08Z to 2026-10-18T14:07:57Z (ticket LUMEN-000123 opened 2026-10-18T13:20:31Z)
+- Store S1654, circuit LUM-DIA-4411654: 2.17 h of Service Unavailability from ticket to restoration (Gold); credit 20% of the $880.00 MRC = $176.00. Last day to claim: 2026-12-30.
+    outage 2026-10-17T14:06:42Z to 2026-10-17T16:25:00Z (ticket LUMEN-000124 opened 2026-10-17T14:14:42Z)
+- Store S1679, circuit LUM-DIA-4411679: 6.50 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000293 opened 2026-10-14T14:29:44Z)
+- Store S1685, circuit LUM-DIA-4411685: 7.57 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000294 opened 2026-10-14T13:25:55Z)
+- Store S1689, circuit LUM-DIA-4411689: 25.38 h of Service Unavailability from ticket to restoration (Gold); credit 100% of the $880.00 MRC = $880.00. Last day to claim: 2026-12-30.
+    outage 2026-10-18T16:04:02Z to 2026-10-19T18:31:24Z (ticket LUMEN-000125 opened 2026-10-18T17:08:28Z)
+- Store S1702, circuit LUM-DIA-4411702: 0.20 h of Service Unavailability from ticket to restoration (Gold); credit 10% of the $880.00 MRC = $88.00. Last day to claim: 2026-12-30.
+    outage 2026-10-06T00:12:40Z to 2026-10-06T00:40:20Z (ticket LUMEN-000126 opened 2026-10-06T00:28:18Z)
+- Store S1731, circuit LUM-DIA-4411731: 6.55 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000295 opened 2026-10-14T14:27:04Z)
+- Store S1737, circuit LUM-DIA-4411737: 7.04 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000296 opened 2026-10-14T13:57:25Z)
+- Store S1738, circuit LUM-DIA-4411738: 7.22 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000297 opened 2026-10-14T13:46:33Z)
+- Store S1758, circuit LUM-DIA-4411758: 7.04 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000298 opened 2026-10-14T13:57:53Z)
+- Store S1776, circuit LUM-DIA-4411776: 7.19 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000299 opened 2026-10-14T13:48:49Z)
+- Store S1796, circuit LUM-DIA-4411796: 7.62 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000300 opened 2026-10-14T13:23:00Z)
+- Store S1811, circuit LUM-DIA-4411811: 7.36 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000301 opened 2026-10-14T13:38:33Z)
+- Store S1851, circuit LUM-DIA-4411851: 6.23 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000302 opened 2026-10-14T14:46:02Z)
+- Store S1862, circuit LUM-DIA-4411862: 5.54 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000303 opened 2026-10-14T15:27:48Z)
+- Store S1865, circuit LUM-DIA-4411865: 6.97 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000304 opened 2026-10-14T14:01:59Z)
+- Store S1880, circuit LUM-DIA-4411880: 6.50 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000305 opened 2026-10-14T14:29:44Z)
+- Store S1932, circuit LUM-DIA-4411932: 7.43 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000306 opened 2026-10-14T13:33:57Z)
+- Store S1934, circuit LUM-DIA-4411934: 7.45 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000307 opened 2026-10-14T13:32:57Z)
+- Store S1992, circuit LUM-DIA-4411992: 6.37 h of Service Unavailability from ticket to restoration (Gold); credit 30% of the $880.00 MRC = $264.00. Last day to claim: 2026-12-30.
+    outage 2026-10-14T13:20:00Z to 2026-10-14T21:00:00Z (ticket LUMEN-000308 opened 2026-10-14T14:37:34Z)
+
+Total requested: $24,992.00.
+Outage times are from our Statseeker ping records; the calculation and its inputs are in proof.json (sha256 b62b7e1dd72be658).

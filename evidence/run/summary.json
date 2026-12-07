@@ -1,0 +1,107 @@
+{
+ "asof": "2026-12-07T12:00:00Z",
+ "months": [
+  "2026-09",
+  "2026-10",
+  "2026-11"
+ ],
+ "source": "simulated statseeker",
+ "totals": {
+  "all": {
+   "owed_usd": 112132,
+   "claimable_now_usd": 86650,
+   "lost_to_deadlines_usd": 25482,
+   "lost_without_ticket_usd": 26480,
+   "would_be_owed_with_tickets_usd": 138612,
+   "uptime_report_claim_usd": 161427,
+   "uptime_report_refused_usd": 22815,
+   "services_owed": 441,
+   "services_claimable": 251
+  },
+  "by_carrier": {
+   "verizon": {
+    "owed_usd": 24605,
+    "claimable_now_usd": 1235,
+    "lost_to_deadlines_usd": 23370,
+    "lost_without_ticket_usd": 8825,
+    "would_be_owed_with_tickets_usd": 33430,
+    "uptime_report_claim_usd": 40845,
+    "uptime_report_refused_usd": 7415,
+    "services_owed": 190,
+    "services_claimable": 12
+   },
+   "lumen": {
+    "owed_usd": 87208,
+    "claimable_now_usd": 85096,
+    "lost_to_deadlines_usd": 2112,
+    "lost_without_ticket_usd": 16984,
+    "would_be_owed_with_tickets_usd": 104192,
+    "uptime_report_claim_usd": 119592,
+    "uptime_report_refused_usd": 15400,
+    "services_owed": 193,
+    "services_claimable": 181
+   },
+   "att": {
+    "owed_usd": 319,
+    "claimable_now_usd": 319,
+    "lost_to_deadlines_usd": 0,
+    "lost_without_ticket_usd": 671,
+    "would_be_owed_with_tickets_usd": 990,
+    "uptime_report_claim_usd": 990,
+    "uptime_report_refused_usd": 0,
+    "services_owed": 58,
+    "services_claimable": 58
+   }
+  },
+  "by_month": {
+   "2026-09": {
+    "owed_usd": 9929.5,
+    "claimable_now_usd": 0,
+    "lost_to_deadlines_usd": 9929.5,
+    "lost_without_ticket_usd": 3688,
+    "would_be_owed_with_tickets_usd": 13617.5,
+    "uptime_report_claim_usd": 21844,
+    "uptime_report_refused_usd": 8226.5,
+    "services_owed": 95,
+    "services_claimable": 0
+   },
+   "2026-10": {
+    "owed_usd": 26607,
+    "claimable_now_usd": 24992,
+    "lost_to_deadlines_usd": 1615,
+    "lost_without_ticket_usd": 4426.5,
+    "would_be_owed_with_tickets_usd": 31033.5,
+    "uptime_report_claim_usd": 38814,
+    "uptime_report_refused_usd": 7780.5,
+    "services_owed": 110,
+    "services_claimable": 99
+   },
+   "2026-11": {
+    "owed_usd": 75595.5,
+    "claimable_now_usd": 61658,
+    "lost_to_deadlines_usd": 13937.5,
+    "lost_without_ticket_usd": 18365.5,
+    "would_be_owed_with_tickets_usd": 93961,
+    "uptime_report_claim_usd": 100769,
+    "uptime_report_refused_usd": 6808,
+    "services_owed": 236,
+    "services_claimable": 152
+   }
+  }
+ },
+ "chronic_rights": 57,
+ "offline_hours": {
+  "Retail": {
+   "stores": 1,
+   "hours": 1.6
+  }
+ },
+ "statseeker_consistency": {
+  "checked": 18495,
+  "agree": 18495,
+  "disagree": []
+ },
+ "down_now": 7,
+ "down_now_without_ticket": 6,
+ "proof_sha256": "b62b7e1dd72be658e4a3cabd40a8685b1b0a4ac0c7a2fc597a0381dad7146a10"
+}

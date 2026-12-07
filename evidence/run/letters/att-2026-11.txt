@@ -1,0 +1,125 @@
+To: AT&T Business Internet (broadband backup circuit) account team
+Re: SLA credit request for 2026-11 (58 circuits, $319.00)
+
+Under the AT&T Internet Service Level Agreement (support article KM1254969) (https://www.att.com/support/smallbusiness/article/internet/KM1254969/), we request the following service credits for 2026-11.
+How to claim (AT&T Internet SLA): "Customer may request a Service credit within 30 days after the event giving rise to the credit by contacting AT&T Internet Customer Care support." Quote the Verifiable Trouble Ticket number on each line.
+
+- Store S0010, circuit ATT-BI-9100010: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000398 opened 2026-11-18T23:57:11Z)
+- Store S0079, circuit ATT-BI-9100079: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000399 opened 2026-11-18T23:04:24Z)
+- Store S0082, circuit ATT-BI-9100082: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000400 opened 2026-11-19T02:15:36Z)
+- Store S0105, circuit ATT-BI-9100105: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000401 opened 2026-11-19T00:07:17Z)
+- Store S0110, circuit ATT-BI-9100110: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000402 opened 2026-11-19T00:38:14Z)
+- Store S0126, circuit ATT-BI-9100126: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000403 opened 2026-11-18T23:59:07Z)
+- Store S0156, circuit ATT-BI-9100156: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000404 opened 2026-11-19T03:16:46Z)
+- Store S0167, circuit ATT-BI-9100167: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000405 opened 2026-11-19T00:26:33Z)
+- Store S0177, circuit ATT-BI-9100177: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000407 opened 2026-11-19T00:03:31Z)
+- Store S0178, circuit ATT-BI-9100178: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000408 opened 2026-11-19T05:59:51Z)
+- Store S0186, circuit ATT-BI-9100186: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000409 opened 2026-11-19T03:11:56Z)
+- Store S0187, circuit ATT-BI-9100187: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000410 opened 2026-11-18T23:38:36Z)
+- Store S0222, circuit ATT-BI-9100222: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000411 opened 2026-11-18T22:58:01Z)
+- Store S0240, circuit ATT-BI-9100240: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000412 opened 2026-11-19T03:08:00Z)
+- Store S0243, circuit ATT-BI-9100243: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000413 opened 2026-11-18T22:50:23Z)
+- Store S0280, circuit ATT-BI-9100280: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000414 opened 2026-11-19T00:00:23Z)
+- Store S0346, circuit ATT-BI-9100346: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000415 opened 2026-11-18T23:47:02Z)
+- Store S0424, circuit ATT-BI-9100424: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000416 opened 2026-11-18T23:16:09Z)
+- Store S0448, circuit ATT-BI-9100448: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000417 opened 2026-11-19T02:03:46Z)
+- Store S0563, circuit ATT-BI-9100563: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-26.
+    outage 2026-11-25T18:32:11Z to 2026-11-27T10:32:11Z (ticket ATT-000164 opened 2026-11-25T19:34:13Z)
+- Store S0648, circuit ATT-BI-9100648: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000418 opened 2026-11-18T22:51:53Z)
+- Store S0665, circuit ATT-BI-9100665: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000420 opened 2026-11-19T05:47:46Z)
+- Store S0674, circuit ATT-BI-9100674: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000421 opened 2026-11-19T00:50:41Z)
+- Store S0720, circuit ATT-BI-9100720: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000422 opened 2026-11-18T22:56:42Z)
+- Store S0784, circuit ATT-BI-9100784: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000423 opened 2026-11-19T00:25:44Z)
+- Store S0823, circuit ATT-BI-9100823: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000424 opened 2026-11-18T23:13:02Z)
+- Store S0887, circuit ATT-BI-9100887: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000425 opened 2026-11-18T23:15:07Z)
+- Store S0937, circuit ATT-BI-9100937: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000426 opened 2026-11-19T03:16:34Z)
+- Store S0958, circuit ATT-BI-9100958: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000427 opened 2026-11-19T05:19:16Z)
+- Store S1030, circuit ATT-BI-9101030: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000428 opened 2026-11-19T02:08:09Z)
+- Store S1036, circuit ATT-BI-9101036: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000429 opened 2026-11-18T23:01:49Z)
+- Store S1064, circuit ATT-BI-9101064: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000430 opened 2026-11-18T22:56:29Z)
+- Store S1071, circuit ATT-BI-9101071: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000431 opened 2026-11-19T03:11:58Z)
+- Store S1093, circuit ATT-BI-9101093: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000432 opened 2026-11-19T02:19:29Z)
+- Store S1105, circuit ATT-BI-9101105: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000433 opened 2026-11-19T00:24:31Z)
+- Store S1141, circuit ATT-BI-9101141: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000434 opened 2026-11-18T22:48:34Z)
+- Store S1225, circuit ATT-BI-9101225: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000435 opened 2026-11-19T00:59:08Z)
+- Store S1235, circuit ATT-BI-9101235: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000436 opened 2026-11-18T23:19:15Z)
+- Store S1238, circuit ATT-BI-9101238: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000437 opened 2026-11-19T01:08:25Z)
+- Store S1252, circuit ATT-BI-9101252: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000438 opened 2026-11-19T02:31:12Z)
+- Store S1258, circuit ATT-BI-9101258: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000439 opened 2026-11-19T02:08:22Z)
+- Store S1328, circuit ATT-BI-9101328: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000440 opened 2026-11-18T23:04:59Z)
+- Store S1332, circuit ATT-BI-9101332: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000441 opened 2026-11-18T23:50:00Z)
+- Store S1464, circuit ATT-BI-9101464: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000442 opened 2026-11-19T00:49:25Z)
+- Store S1470, circuit ATT-BI-9101470: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000443 opened 2026-11-19T02:17:33Z)
+- Store S1501, circuit ATT-BI-9101501: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000445 opened 2026-11-19T00:18:13Z)
+- Store S1520, circuit ATT-BI-9101520: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000446 opened 2026-11-19T00:32:36Z)
+- Store S1615, circuit ATT-BI-9101615: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000448 opened 2026-11-18T23:45:57Z)
+- Store S1651, circuit ATT-BI-9101651: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000449 opened 2026-11-19T03:46:34Z)
+- Store S1691, circuit ATT-BI-9101691: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000450 opened 2026-11-18T22:57:03Z)
+- Store S1697, circuit ATT-BI-9101697: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000451 opened 2026-11-19T03:58:48Z)
+- Store S1774, circuit ATT-BI-9101774: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000452 opened 2026-11-19T00:20:16Z)
+- Store S1809, circuit ATT-BI-9101809: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000453 opened 2026-11-19T00:01:20Z)
+- Store S1963, circuit ATT-BI-9101963: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000454 opened 2026-11-18T22:46:40Z)
+- Store S1966, circuit ATT-BI-9101966: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000455 opened 2026-11-18T23:35:42Z)
+- Store S1976, circuit ATT-BI-9101976: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000456 opened 2026-11-19T00:08:39Z)
+- Store S1984, circuit ATT-BI-9101984: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-19.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000457 opened 2026-11-18T23:48:02Z)
+- Store S1996, circuit ATT-BI-9101996: 1 restoration(s) over 24 h from the ticket -> one day's credit each; credit 3.33% of the $165.00 MRC = $5.50. Last day to claim: 2026-12-20.
+    outage 2026-11-18T22:40:00Z to 2026-11-20T06:10:00Z (ticket ATT-000458 opened 2026-11-19T01:39:46Z)
+
+Total requested: $319.00.
+Outage times are from our Statseeker ping records; the calculation and its inputs are in proof.json (sha256 b62b7e1dd72be658).

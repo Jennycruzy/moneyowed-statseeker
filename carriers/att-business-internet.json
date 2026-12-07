@@ -1,0 +1,22 @@
+{
+ "carrier": "att",
+ "name": "AT&T Business Internet (broadband backup circuit)",
+ "document": "AT&T Internet Service Level Agreement (support article KM1254969)",
+ "url": "https://www.att.com/support/smallbusiness/article/internet/KM1254969/",
+ "page_updated": "Last updated: December 7, 2022",
+ "fetched": "2026-12-07",
+ "document_sha256": "16d0fe85c6b9aa981745c2dae9e9a70794de705019d9461a62340bce4cf79ef8",
+ "quotes": {
+  "restoration": "Customer connectivity shall be restored in 24 hours or less from the time AT&T is notified of the outage. Customer shall be entitled to one (1) day's credit* (based on 30 day calendar month) from the Customer's monthly recurring service fees if AT&T fails to meet the 24 Hour Service Restoration",
+  "exclusions": "(a) scheduled Network maintenance; (b) the occurrence of a Force Majeure event ... (d) any CPE failures; (e) any outage involving access facilities; including Central Office (CO), Remote Terminal (RT), or Digital Subscriber Line Access Multiplexer (DSLAM) equipment.",
+  "ticket_rule": "AT&T Technical Support will investigate the reported outage and assign a trouble ticket number. ... A Verifiable Trouble Ticket must accompany Customer's request for any SLA credit",
+  "claim_deadline": "Customer may request a Service credit within 30 days after the event giving rise to the credit by contacting AT&T Internet Customer Care support.",
+  "cap": "In any calendar month Customer's aggregated SLA credits may not exceed, for any Internet Service line, one month's worth of the monthly service fee for the affected Line.",
+  "not_automatic": "Credits are not automatically applied. Customer must apply by calling our Customer Care center listed on your bill."
+ },
+ "not_claimed": "The page's 99.9% network availability, 40 ms latency and 0.1% packet loss promises are measured by AT&T between its own backbone points of presence, so store telemetry cannot show them missed; only the 24-hour restoration promise is checked here.",
+ "restore_limit_seconds": 86400,
+ "credit_days": 1,
+ "claim_days_after_event": 30,
+ "cap_pct": 100
+}

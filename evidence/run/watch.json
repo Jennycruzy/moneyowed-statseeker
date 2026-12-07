@@ -1,0 +1,96 @@
+{
+ "asof": "2026-12-07T12:00:00Z",
+ "down_now": [
+  {
+   "device": "S0008-VZ1",
+   "circuit_id": "VZ/IDM/700025",
+   "store": "S0008",
+   "carrier": "verizon",
+   "role": "primary",
+   "down_since": "2026-12-07T10:27:41.000Z",
+   "minutes_down": 92,
+   "ticket": null,
+   "router_down": false,
+   "action": "OPEN A TROUBLE TICKET NOW",
+   "why": "no ticket: Verizon does not count an interruption \"for which no trouble ticket was opened\"; down 92 min so far"
+  },
+  {
+   "device": "S0319-LUM1",
+   "circuit_id": "LUM-DIA-4410319",
+   "store": "S0319",
+   "carrier": "lumen",
+   "role": "primary",
+   "down_since": "2026-12-07T10:19:41.000Z",
+   "minutes_down": 100,
+   "ticket": null,
+   "router_down": false,
+   "action": "OPEN A TROUBLE TICKET NOW",
+   "why": "no ticket: all 100 min so far do not count until a ticket is opened"
+  },
+  {
+   "device": "S0630-VZ1",
+   "circuit_id": "VZ/IDM/701891",
+   "store": "S0630",
+   "carrier": "verizon",
+   "role": "primary",
+   "down_since": "2026-12-07T07:20:31.000Z",
+   "minutes_down": 279,
+   "ticket": "VERIZON-000593",
+   "router_down": false,
+   "action": "none",
+   "why": "ticket VERIZON-000593 open: the outage counts toward Availability and the repair clock runs from 07:53 UTC"
+  },
+  {
+   "device": "S0941-LUM1",
+   "circuit_id": "LUM-DIA-4410941",
+   "store": "S0941",
+   "carrier": "lumen",
+   "role": "primary",
+   "down_since": "2026-12-07T11:34:56.000Z",
+   "minutes_down": 25,
+   "ticket": null,
+   "router_down": false,
+   "action": "OPEN A TROUBLE TICKET NOW",
+   "why": "no ticket: all 25 min so far do not count until a ticket is opened"
+  },
+  {
+   "device": "S1252-LUM1",
+   "circuit_id": "LUM-DIA-4411252",
+   "store": "S1252",
+   "carrier": "lumen",
+   "role": "primary",
+   "down_since": "2026-12-07T10:37:19.000Z",
+   "minutes_down": 83,
+   "ticket": null,
+   "router_down": false,
+   "action": "OPEN A TROUBLE TICKET NOW",
+   "why": "no ticket: all 83 min so far do not count until a ticket is opened"
+  },
+  {
+   "device": "S1563-LUM1",
+   "circuit_id": "LUM-DIA-4411563",
+   "store": "S1563",
+   "carrier": "lumen",
+   "role": "primary",
+   "down_since": "2026-12-07T07:31:32.000Z",
+   "minutes_down": 268,
+   "ticket": null,
+   "router_down": false,
+   "action": "OPEN A TROUBLE TICKET NOW",
+   "why": "no ticket: all 268 min so far do not count until a ticket is opened"
+  },
+  {
+   "device": "S1874-VZ1",
+   "circuit_id": "VZ/IDM/705623",
+   "store": "S1874",
+   "carrier": "verizon",
+   "role": "primary",
+   "down_since": "2026-12-07T10:17:23.000Z",
+   "minutes_down": 103,
+   "ticket": null,
+   "router_down": false,
+   "action": "OPEN A TROUBLE TICKET NOW",
+   "why": "no ticket: Verizon does not count an interruption \"for which no trouble ticket was opened\"; down 103 min so far"
+  }
+ ]
+}
