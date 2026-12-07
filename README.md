@@ -4,6 +4,8 @@ A retail or pharmacy chain with thousands of stores buys a WAN circuit for every
 
 **Telegraph use cases:** #39–#44 (Statseeker, Walmart, CVS). This entry covers the SLA violations and what they cost in money, across 2,000 stores.
 
+**Page:** https://moneyowed.vercel.app/statseeker
+
 ```bash
 git clone https://github.com/Jennycruzy/moneyowed-statseeker && cd moneyowed-statseeker
 npm install
