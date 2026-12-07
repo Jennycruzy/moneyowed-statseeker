@@ -45,7 +45,7 @@ Read 26 Statseeker responses in 3.3 s; Statseeker's own availability agrees with
 | An uptime-report claim (every down minute) | $40,845 | $119,592 | $990 | $161,427 |
 | ... of which the terms do not pay | $7,415 | $15,400 | $0 | $22,815 |
 
-Pharmacies are $41,613 of the $112,132 owed (475 circuit-months) and retail stores $70,519 (818). Every circuit-month is in [circuit-months.csv](evidence/run/circuit-months.csv) and every outage in [outages.csv](evidence/run/outages.csv).
+Pharmacies are $41,613 of the $112,132 owed (157 circuit-months) and retail stores $70,519 (284). Every circuit-month is in [circuit-months.csv](evidence/run/circuit-months.csv) and every outage in [outages.csv](evidence/run/outages.csv).
 
 **Where the money goes:**
 
